@@ -1,14 +1,20 @@
 ## Hi there 👋
 [![Solved.ac Profile](http://mazassumnida.wtf/api/generate_badge?boj=leece03)](https://solved.ac/leece03)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=leece03&layout=compact&theme=tokyonight)
 
 
 <!--
 **leece03/leece03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
-
-
+//![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=leece03&layout=compact&theme=tokyonight)
+<img src="https://img.shields.io/badge/c++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"> <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=C&logoColor=white">
+<img src="https://img.shields.io/badge/JavaScript-87CEFA?style=for-the-badge&logo=javascript&logoColor=black">
+<img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/html5-302683?style=for-the-badge&logo=html5&logoColor=white">
+<img src="https://img.shields.io/badge/java-007396?style=for-the-badge&logo=java&logoColor=white">
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=Kotlin&logoColor=white">
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=Android&logoColor=white">
+<img src="https://img.shields.io/badge/unity-000000?style=for-the-badge&logo=Unity&logoColor=white">
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
